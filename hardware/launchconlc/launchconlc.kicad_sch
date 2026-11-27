@@ -3024,7 +3024,7 @@
 		(uuid "34db72fa-196a-4d01-b040-ee53a30b5c49")
 	)
 	(label "3V3"
-		(at 118.11 149.86 0)
+		(at 100.33 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3233,7 +3233,7 @@
 		)
 		(uuid "df50e643-4859-41ee-8770-e6d9a66a8350")
 	)
-	(label "SWITCH_2"
+	(label "SWITCH_1"
 		(at 124.46 127 0)
 		(effects
 			(font
