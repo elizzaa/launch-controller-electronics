@@ -2973,7 +2973,7 @@
 		)
 		(uuid "05a0dedc-c35f-4391-94d0-29b64f606cc4")
 	)
-	(label "SWITCH_3"
+	(label "KEYSWITCH_2"
 		(at 124.46 132.08 0)
 		(effects
 			(font
@@ -3033,7 +3033,7 @@
 		)
 		(uuid "3bd5d326-0a43-460d-8938-b6509e21ea6d")
 	)
-	(label "SWITCH_3"
+	(label "KEYSWITCH_2"
 		(at 248.92 120.65 0)
 		(effects
 			(font
@@ -5197,7 +5197,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SWITCH"
+		(property "Value" "KEYSWITCH_1"
 			(at 48.26 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
