@@ -2675,6 +2675,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 69.85) (xy 137.16 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7745f0b0-ea77-406c-b2ed-555cff156c7b")
+	)
+	(wire
+		(pts
 			(xy 176.53 127) (xy 190.5 127)
 		)
 		(stroke
@@ -3202,6 +3212,16 @@
 			(justify left bottom)
 		)
 		(uuid "a5e29141-6a5b-48b6-ba0e-f040b2ca4783")
+	)
+	(label "SPI_MISO"
+		(at 121.92 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9cb5342-244b-48e4-b2af-9291d36c1d1c")
 	)
 	(label "SPI_MISO"
 		(at 190.5 127 0)
